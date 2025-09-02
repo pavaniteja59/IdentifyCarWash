@@ -1,12 +1,13 @@
 package pages;
 
 import base.BasePage;
+import org.openqa.selenium.StaleElementReferenceException;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.support.FindBy;
 import org.openqa.selenium.support.ui.ExpectedConditions;
-
-
+import org.apache.logging.log4j.LogManager;
+import org.apache.logging.log4j.Logger;
 import java.util.ArrayList;
 import java.util.List;
 
@@ -16,13 +17,12 @@ import java.util.List;
  * Inherits common functionality from BasePage.
  */
 public class HomePage extends BasePage {
-
-
+     static final Logger logger=LogManager.getLogger(HomePage.class);
     // Constructor initializes WebDriver and page elements
     public HomePage(WebDriver driver) {
         super(driver);
+        logger.info("HomePage initialized.");
     }
-
 
     // WebElement for dismissing the initial popup
     @FindBy(xpath = "//a[text()='Maybe Later']")
@@ -45,8 +45,11 @@ public class HomePage extends BasePage {
 
 
     // WebElement for selecting a custom location from suggestions
+    @FindBy(xpath = "//div[starts-with(text(),'Trending')]/ancestor::li/following::li[1]")
+    WebElement customLocation1;
+
     @FindBy(id = "react-autowhatever-city-auto-suggest--item-1")
-    WebElement customLocation;
+    WebElement customLocation2;
 
 
     // WebElement for popular categories section
@@ -86,6 +89,7 @@ public class HomePage extends BasePage {
     public void handlePopups(){
         popUp.click();
         closeBanner.click();
+        logger.info("Pop-ups's Handled");
     }
 
 
@@ -94,6 +98,7 @@ public class HomePage extends BasePage {
      */
     public void clickOnCategories(){
         popularCategories.click();
+        logger.info("'Categories' button clicked");
     }
 
 
@@ -102,6 +107,7 @@ public class HomePage extends BasePage {
      * @return Title of the current page
      */
     public String getTitle(){
+        logger.info("Title Returned");
         return driver.getTitle();
     }
 
@@ -111,11 +117,13 @@ public class HomePage extends BasePage {
      * @return List of category names
      */
     public List<String> gatherCategories(){
+        logger.info("Started collecting category Names");
         List<String> categoriesList=new ArrayList<>();
         for(WebElement e:categories){
             String category=e.getText();
             categoriesList.add(category);
         }
+        logger.info("Completed collecting the categories");
         return categoriesList;
     }
 
@@ -125,12 +133,14 @@ public class HomePage extends BasePage {
      * @return Service title text
      */
     public String getServiceTitle(){
+        logger.info("Service title return Successfully");
         return wait.until(ExpectedConditions.visibilityOf(serviceMsg)).getText();
     }
 
 // closes the categories popup
     public void closeCategories(){
         popClose.click();
+        logger.info("Pop up handled");
     }
 
 
@@ -142,9 +152,22 @@ public class HomePage extends BasePage {
     public void handleLocation(String locationVal){
         if(!locationVal.equalsIgnoreCase("near me")){
             wait.until(ExpectedConditions.elementToBeClickable(location)).click();
-            wait.until(ExpectedConditions.visibilityOf(location)).sendKeys(locationVal);
-            wait.until(ExpectedConditions.elementToBeClickable(customLocation)).click();
+            location.sendKeys(locationVal);
+            try {
+                if(customLocation1.isDisplayed()){
+                    customLocation1.click();
+                }else{
+                    customLocation2.click();
+                }
+            }catch (StaleElementReferenceException e){
+                if(customLocation1.isDisplayed()){
+                    customLocation1.click();
+                }else{
+                    customLocation2.click();
+                }
+            }
         }
+        logger.info("location Handled");
     }
 
 
@@ -154,6 +177,7 @@ public class HomePage extends BasePage {
      */
     public void setSearchField(String service){
         searchField.sendKeys(service);
+        logger.info("Searching for the Service");
     }
 
 
@@ -163,10 +187,12 @@ public class HomePage extends BasePage {
     public void clickOnSearchWithWait(){
         searchButton.click();
         wait.until(ExpectedConditions.visibilityOf(filters));
+        logger.info("successfully filtered the service");
     }
 
     public void clickOnSearch(){
         searchButton.click();
+        logger.info("Click on search Button");
     }
 
 

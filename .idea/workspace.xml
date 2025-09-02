@@ -4,7 +4,16 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
+<<<<<<< HEAD
     <list default="true" id="dd0a20fc-eebc-49ad-b041-cdeeeec4c439" name="Changes" comment="" />
+=======
+    <list default="true" id="dd0a20fc-eebc-49ad-b041-cdeeeec4c439" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/pages/HomePage.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/pages/HomePage.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/testRunner/TestRunner.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/testRunner/TestRunner.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/testdata/test_data.xlsx" beforeDir="false" afterPath="$PROJECT_DIR$/testdata/test_data.xlsx" afterDir="false" />
+    </list>
+>>>>>>> 134f812202aac988ebcc122e6584cbf2b7e25e44
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -34,6 +43,7 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
+<<<<<<< HEAD
   <component name="PropertiesComponent">{
   &quot;keyToString&quot;: {
     &quot;Cucumber Java.Scenario: .executor&quot;: &quot;Run&quot;,
@@ -52,10 +62,33 @@
     &quot;project.structure.proportion&quot;: &quot;0.15&quot;,
     &quot;project.structure.side.proportion&quot;: &quot;0.2&quot;,
     &quot;settings.editor.selected.configurable&quot;: &quot;preferences.pluginManager&quot;
+=======
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Cucumber Java.Scenario: .executor": "Run",
+    "Cucumber Java.Scenario: Successful search from Excel.executor": "Run",
+    "Cucumber Java.Scenario: Successful search.executor": "Run",
+    "Cucumber Java.Scenario: Verify that the number of displayed items matches the expected count.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "TestNG.C:/Users/2421185/Documents/JustDail/IdentifyCarWashes/testng.xml.executor": "Run",
+    "TestNG.TestRunner.executor": "Run",
+    "git-widget-placeholder": "pages",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "C:/Dinesh/java/Hackathon/IdentifyServices/selenium_grid",
+    "project.structure.last.edited": "Modules",
+    "project.structure.proportion": "0.15",
+    "project.structure.side.proportion": "0.2",
+    "settings.editor.selected.configurable": "preferences.pluginManager"
+>>>>>>> 134f812202aac988ebcc122e6584cbf2b7e25e44
   }
-}</component>
+}]]></component>
   <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Dinesh\java\Hackathon\IdentifyServices\selenium_grid" />
+    </key>
     <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Dinesh\java\Hackathon\IdentifyServices\selenium_grid" />
       <recent name="C:\Users\2421185\Documents\JustDail\IdentifyCarWashes\src\test\resources" />
     </key>
   </component>
@@ -141,9 +174,11 @@
       <list>
         <item itemvalue="TestNG.C:/Users/2421159/eclipse-workspace/IdentifyCarWashes/test-output/testng-failed.xml" />
         <item itemvalue="TestNG.C:/Users/2421185/Documents/JustDail/IdentifyCarWashes/testng.xml" />
-        <item itemvalue="Cucumber Java.Scenario: " />
         <item itemvalue="TestNG.TestRunner" />
+<<<<<<< HEAD
         <item itemvalue="Cucumber Java.Scenario: Successful search from Excel" />
+=======
+>>>>>>> 134f812202aac988ebcc122e6584cbf2b7e25e44
       </list>
     </recent_temporary>
   </component>
@@ -157,6 +192,9 @@
       <updated>1755857725462</updated>
     </task>
     <servers />
+  </component>
+  <component name="UnknownFeatures">
+    <option featureType="com.intellij.fileTypeFactory" implementationName="*.bat" />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
     <option name="TAB_STATES">

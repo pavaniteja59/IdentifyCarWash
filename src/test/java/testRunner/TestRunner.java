@@ -14,7 +14,13 @@ import utilities.ReportOpener;
  * TestRunner class to configure and execute Cucumber tests using TestNG.
  */
 @CucumberOptions(
+<<<<<<< HEAD
         features = {"src/test/resources/features/free_listing_login.feature"},  // Path to feature files
+=======
+
+        features = {"src/test/resources/features/category_display.feature"},  // Path to feature files
+
+>>>>>>> 134f812202aac988ebcc122e6584cbf2b7e25e44
         //features= {"@target/rerun.txt"},
         glue = {"stepDefinitions", "hooks"},  // Step definitions and hooks
         //tags = "@Sanity or @Regression",  // Tags to filter scenarios
